@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kali-webterminal
+    runtime: docker
+    region: frankfurt
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: USERNAME
+        value: kali
+      - key: PASSWORD
+        generateValue: true
+
+previews:
+  generation: "off"
